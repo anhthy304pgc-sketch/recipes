@@ -1,0 +1,369 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #5a4a42;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #ffb5a7;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #ffe5d9;
+}
+
+/* Home Page */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.photo-placeholder img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid #ffcdb2;
+}
+
+.intro {
+    max-width: 600px;
+}
+
+.intro h2 {
+    color: #e76f51;
+    margin-bottom: 10px;
+}
+
+/* Cards */
+.details,
+.content-card {
+    background: white;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.details h2,
+.content-card h2 {
+    color: #e76f51;
+    margin-bottom: 15px;
+}
+
+.details ul {
+    list-style: none;
+}
+
+.details li {
+    margin-bottom: 10px;
+}
+
+/* Gallery Section */
+.gallery {
+    padding: 40px;
+    text-align: center;
+}
+
+.gallery h2 {
+    color: #e76f51;
+    margin-bottom: 25px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Photo Cards */
+.photo-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.photo-card:hover img {
+    transform: scale(1.08);
+}
+
+/* Overlay Caption */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.photo-card:hover .overlay {
+    transform: translateY(0);
+}
+
+/* Lightbox */
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+#lightbox-img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+#close {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#close:hover {
+    color: #ffb5a7;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #ffb5a7;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+
+.recipe-image {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 15px;
+    margin: 20px 0;
+    display: block;
+}
+
+.recipe-info {
+    background: #ffe5d9;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.content-card ul,
+.content-card ol {
+    margin-left: 25px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.content-card h3 {
+    color: #e76f51;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+.recipe-header {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.recipe-image {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    flex-shrink: 0;
+}
+
+.recipe-intro {
+    flex: 1;
+}
+
+.recipe-info {
+    background: #ffe5d9;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+
+    .recipe-header {
+        flex-direction: column;
+    }
+
+    .recipe-image {
+        width: 100%;
+    }
+}
+
+
+.content-card {
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.content-card {
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+/* ==========================
+   BANANA BREAD PAGE
+   ========================== */
+/* =========================================
+   BANANA BREAD PAGE BACKGROUND
+   ========================================= */
+
+.banana-page {
+    background-image: url("images/360_F_775052252_1SbTcYR8BXZfMlFFR2dehsWQoNulZjKK.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.banana-page .content-card {
+    background: rgba(255, 248, 235, 0.94);
+    backdrop-filter: blur(3px);
+}
+.banana-page header {
+    background-color: #b8860b;
+}
+
+.banana-page h2,
+.banana-page h3 {
+    color: #8b6508;
+}
+
+.banana-page footer {
+    background-color: #b8860b;
+}
+/* ==========================
+   BROWNIE PAGE
+   ========================== */
+/* =========================================
+   BROWNIE PAGE
+   ========================================= */
+
+.brownie-page {
+    background-image: url("images/brownie-pattern-chocolate-dessert-backgrounds-600nw-2244292099.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.brownie-page .content-card {
+    background: rgba(255, 248, 245, 0.94);
+    backdrop-filter: blur(3px);
+}
+
+.brownie-page header {
+    background-color: #4a2c2a;
+}
+
+.brownie-page h2,
+.brownie-page h3 {
+    color: #5c3b2e;
+}
+
+.brownie-page .recipe-info {
+    background: rgba(245, 225, 210, 0.95);
+}
+
+.brownie-page footer {
+    background-color: #4a2c2a;
+}
+
+/* ==========================
+   COOKIE PAGE
+   ========================== */
+
+/* =========================================
+   CHOCOLATE CHIP COOKIE PAGE
+   ========================================= */
+
+.cookie-page {
+    background-image: url("images/cookiesbackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.cookie-page .content-card {
+    background: rgba(255, 250, 240, 0.94);
+    backdrop-filter: blur(3px);
+}
+
+.cookie-page header {
+    background-color: #c17a56;
+}
+
+.cookie-page h2,
+.cookie-page h3 {
+    color: #8b5a3c;
+}
+
+.cookie-page .recipe-info {
+    background: rgba(250, 230, 210, 0.95);
+}
+
+.cookie-page footer {
+    background-color: #c17a56;
+}
